@@ -43,11 +43,11 @@
     "@ngrx/store": "^20.1.0",
     "@ngrx/store-devtools": "^20.1.0",
     "@stomp/stompjs": "^7.5.0",
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.2",
     "rxjs": "~7.8.0",
     "sockjs-client": "^1.6.1",
     "tslib": "^2.3.0",
-    "zone.js": "~0.15.0"
+    "zone.js": "~0.16.3"
   },
   "devDependencies": {
     "@angular/build": "^20.3.42",
@@ -57,18 +57,18 @@
     "@types/jasmine": "~5.1.0",
     "@types/sockjs-client": "^1.5.4",
     "angular-eslint": "^20.7.0",
-    "cypress": "^16.2.1",
+    "cypress": "^16.5.0",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "jasmine-core": "~5.9.0",
     "karma": "~6.4.0",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
-    "karma-jasmine-html-reporter": "~2.1.0",
-    "prettier": "^3.9.10",
+    "karma-jasmine-html-reporter": "~2.3.0",
+    "prettier": "^3.10.2",
     "typescript": "~5.9.2",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   },
   "overrides": {
     "minimatch@>=7.0.0 <11.0.1": "^11.0.5",
